@@ -252,38 +252,6 @@ The Executive Dashboard provides an at-a-glance view of engineering operations.
 
 ---
 
-# 📸 Screenshots
-
-## Dashboard
-
-> *(Insert Dashboard Screenshot)*
-
----
-
-## Workforce Intelligence
-
-> *(Insert Screenshot)*
-
----
-
-## Repository Intelligence
-
-> *(Insert Screenshot)*
-
----
-
-## AI Assistant
-
-> *(Insert Screenshot)*
-
----
-
-## Reports
-
-> *(Insert Screenshot)*
-
----
-
 # ⚙ Tech Stack
 
 ## Frontend
